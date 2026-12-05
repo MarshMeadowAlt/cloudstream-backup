@@ -1,8 +1,5 @@
-> **Backup/clone of [MarshMeadow/cloudstream](https://github.com/MarshMeadow/cloudstream) — fork of [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)** — mirrored copy for archival; development happens on the upstream repo.
-
----
-
 > **Backup/clone of [MarshMeadow/cloudstream](https://github.com/MarshMeadow/cloudstream)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)** — this backup mirrors a fork; development happens on the upstream repo.
 
 ---
 
